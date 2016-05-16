@@ -2,7 +2,6 @@ Welcome to the Dungeon-Assault wiki!
 
 To do list: 
 * Shop functionality
-* Inventory system
 * Text boxes
 * Additional enemy A.I. types (This includes bosses) 
 * More than one level
